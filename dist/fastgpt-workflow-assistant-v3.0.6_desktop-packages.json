@@ -11,30 +11,30 @@
   "packages": {
     "trae": {
       "file": "fastgpt-workflow-assistant-v3.0.6_Trae_import-ready.zip",
-      "sha256": "A8456EA353326C09921186D829FDEB7727F15C22D276D068E6CF56624CEA8229",
-      "size": 468563,
+      "sha256": "7463A0D8948E3D86C58E6BC8265762A178548DA6EE76A2CBDE7DA424BAE04190",
+      "size": 469319,
       "files": 75,
       "skill_entry": "SKILL.md"
     },
     "workbuddy": {
       "file": "fastgpt-workflow-assistant-v3.0.6_WorkBuddy_import-ready.zip",
-      "sha256": "FA6863E368E523FEBB4BB0F65D8D7C036254D77B6FA1B96BF9BFDB25B90F19B0",
-      "size": 468042,
+      "sha256": "F613B3B062E4A978F207B08C9AC3AF761B4DEF7F60DEF2CED632E343E65BC921",
+      "size": 468819,
       "files": 75,
       "skill_entry": "SKILL.md",
       "max_path_parts": 2
     },
     "agent_skills": {
       "file": "fastgpt-workflow-assistant-v3.0.6_AgentSkills_folder.zip",
-      "sha256": "F1BF4D097BDA1830040F4DD1609A7415343CD7591BBE5B4461FA9DEEF9C46F57",
-      "size": 472613,
+      "sha256": "339B87F256C14F31EBF73D6C11F531214428BD08C6B7B58B203501755FE89849",
+      "size": 473369,
       "files": 75,
       "skill_entry": "fastgpt-workflow-assistant/SKILL.md"
     },
     "hermes": {
       "file": "fastgpt-workflow-assistant-v3.0.6_Hermes_folder.zip",
-      "sha256": "F1BF4D097BDA1830040F4DD1609A7415343CD7591BBE5B4461FA9DEEF9C46F57",
-      "size": 472613,
+      "sha256": "339B87F256C14F31EBF73D6C11F531214428BD08C6B7B58B203501755FE89849",
+      "size": 473369,
       "files": 75,
       "skill_entry": "fastgpt-workflow-assistant/SKILL.md"
     }

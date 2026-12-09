@@ -41,6 +41,12 @@ def main():
         original = {name: z.read(name) for name in z.namelist()}
     assert json.loads(original['assets/skill-version.json'])['version'] == version
     assert json.loads(original['assets/skill-version.json']) == json.loads((SKILL / 'assets/skill-version.json').read_text(encoding='utf-8-sig')), 'Skill ZIP revision differs from source; rebuild the WorkBuddy skill package first'
+    public_intro = (ROOT / 'README.md').read_text(encoding='utf-8')
+    release_notes = (ROOT / f'release-notes-v{version}.md').read_text(encoding='utf-8')
+    for intro in (public_intro, release_notes, original['SKILL.md'].decode('utf-8'),
+                  (ROOT / 'expert/README.md').read_text(encoding='utf-8'),
+                  (ROOT / 'expert/agent.md').read_text(encoding='utf-8')):
+        assert version in intro and '多 Sheet Excel' in intro and '504' in intro, 'Incomplete release introduction'
     skill_prefix = 'skills/fastgpt-workflow-assistant/'
     entries = {skill_prefix + name: data for name, data in original.items()}
     assert all(not name.startswith('/') and '..' not in name.split('/') and '\\' not in name for name in entries)

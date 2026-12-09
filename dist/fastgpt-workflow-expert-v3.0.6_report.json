@@ -2,9 +2,9 @@
   "expert": "fastgpt-workflow-expert",
   "expert_version": "3.0.6",
   "embedded_skill_version": "3.0.6",
-  "local_revision": "release-20261208",
+  "local_revision": "docs-20261209-r1",
   "file": "fastgpt-workflow-expert-v3.0.6_WorkBuddy_expert.zip",
-  "sha256": "C052EF886CF236598B2960B5256C90FC44EE7BAE9CB705B9B3A16296A79D2999",
+  "sha256": "C2850E76AAD2D32350D0BDA91ED4118556563C9D80388F601313AFD579BD4473",
   "files": 80,
   "embedded_skill_byte_identical": true,
   "zip_crc": "passed",
@@ -26,7 +26,7 @@
         "declared_skills": [
           "./skills/fastgpt-workflow-assistant"
         ],
-        "sha256": "dda5ab6dfa1e154e6913a5f2dc34e7dfbcdb5ce96b12cfe09a835a75f4bfcf58"
+        "sha256": "223f671659466bc4fead1cdd5c45a061d25a6328a3bf4269003a4e1b43dec33e"
       }
     ],
     "skills": [
@@ -34,14 +34,14 @@
         "file": "skills/fastgpt-workflow-assistant/assets/skill-version.json",
         "name": "fastgpt-workflow-assistant",
         "skill_version": "3.0.6",
-        "local_revision": "release-20261208",
-        "build_id": "3.0.6-20261208-release",
+        "local_revision": "docs-20261209-r1",
+        "build_id": "3.0.6-20261209-docs1",
         "skill_entry_present": true,
-        "sha256": "2a3ad91c0bec7dd7e7f194279876c55fad268c2e81f671c334fd771604d22bc9"
+        "sha256": "5e05503f384fc9716da3b86e7c882f5f29ebff316f35de459c75c99ecc96b31c"
       }
     ],
     "warnings": [],
-    "archive_sha256": "c052ef886cf236598b2960b5256c90fc44ee7bae9cb705b9b3a16296a79d2999",
+    "archive_sha256": "c2850e76aad2d32350d0bda91ed4118556563c9d80388f601313afd579bd4473",
     "platform_version": "unknown",
     "marketplace_effective_version": "not_checked",
     "scope": "local metadata only; node version and download time do not establish platform or publication version"

@@ -6,28 +6,28 @@
   "release_date": "2026-12-08",
   "package_file": "fastgpt-workflow-assistant-v3.0.6.zip",
   "latest_package_file": "fastgpt-workflow-assistant-latest.zip",
-  "package_sha256": "A8456EA353326C09921186D829FDEB7727F15C22D276D068E6CF56624CEA8229",
-  "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-assistant-v3.0.6.zip",
+  "package_sha256": "7463A0D8948E3D86C58E6BC8265762A178548DA6EE76A2CBDE7DA424BAE04190",
+  "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-assistant-v3.0.6.zip",
   "latest_package_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/fastgpt-workflow-assistant-latest.zip",
   "manifest_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/latest.json",
   "raw_manifest_url": "https://raw.githubusercontent.com/EnderZhou/fastgpt-workflow-assistant/main/latest.json",
-  "release_notes_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/tag/v3.0.6",
+  "release_notes_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/tag/v3.0.6-docs.1",
   "version_scheme": "semver",
   "automatic_update": false,
   "rollback_supported": true,
-  "notes": "独立技能、专家和内置技能统一升级至 3.0.6，保留 3.0.5 专家审核修订和批量查询指南。",
+  "notes": "补全 3.0.6 在仓库、技能入口、专家正文和卡片中的多表与整批查询说明。",
   "client_packages": {
     "trae": {
       "package_file": "fastgpt-workflow-assistant-v3.0.6_Trae_import-ready.zip",
-      "package_sha256": "A8456EA353326C09921186D829FDEB7727F15C22D276D068E6CF56624CEA8229",
-      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-assistant-v3.0.6_Trae_import-ready.zip",
+      "package_sha256": "7463A0D8948E3D86C58E6BC8265762A178548DA6EE76A2CBDE7DA424BAE04190",
+      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-assistant-v3.0.6_Trae_import-ready.zip",
       "skill_entry": "SKILL.md",
       "target_client_import": "not_verified"
     },
     "workbuddy": {
       "package_file": "fastgpt-workflow-assistant-v3.0.6_WorkBuddy_import-ready.zip",
-      "package_sha256": "FA6863E368E523FEBB4BB0F65D8D7C036254D77B6FA1B96BF9BFDB25B90F19B0",
-      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-assistant-v3.0.6_WorkBuddy_import-ready.zip",
+      "package_sha256": "F613B3B062E4A978F207B08C9AC3AF761B4DEF7F60DEF2CED632E343E65BC921",
+      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-assistant-v3.0.6_WorkBuddy_import-ready.zip",
       "skill_entry": "SKILL.md",
       "target_client_import": "not_verified",
       "max_path_parts": 2,
@@ -35,15 +35,15 @@
     },
     "agent_skills": {
       "package_file": "fastgpt-workflow-assistant-v3.0.6_AgentSkills_folder.zip",
-      "package_sha256": "F1BF4D097BDA1830040F4DD1609A7415343CD7591BBE5B4461FA9DEEF9C46F57",
-      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-assistant-v3.0.6_AgentSkills_folder.zip",
+      "package_sha256": "339B87F256C14F31EBF73D6C11F531214428BD08C6B7B58B203501755FE89849",
+      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-assistant-v3.0.6_AgentSkills_folder.zip",
       "skill_entry": "fastgpt-workflow-assistant/SKILL.md",
       "target_client_import": "not_verified"
     },
     "hermes": {
       "package_file": "fastgpt-workflow-assistant-v3.0.6_Hermes_folder.zip",
-      "package_sha256": "F1BF4D097BDA1830040F4DD1609A7415343CD7591BBE5B4461FA9DEEF9C46F57",
-      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-assistant-v3.0.6_Hermes_folder.zip",
+      "package_sha256": "339B87F256C14F31EBF73D6C11F531214428BD08C6B7B58B203501755FE89849",
+      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-assistant-v3.0.6_Hermes_folder.zip",
       "skill_entry": "fastgpt-workflow-assistant/SKILL.md",
       "target_client_import": "not_verified"
     }
@@ -54,8 +54,8 @@
       "expert_version": "3.0.6",
       "embedded_skill_version": "3.0.6",
       "package_file": "fastgpt-workflow-expert-v3.0.6_WorkBuddy_expert.zip",
-      "package_sha256": "C052EF886CF236598B2960B5256C90FC44EE7BAE9CB705B9B3A16296A79D2999",
-      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6/fastgpt-workflow-expert-v3.0.6_WorkBuddy_expert.zip",
+      "package_sha256": "C2850E76AAD2D32350D0BDA91ED4118556563C9D80388F601313AFD579BD4473",
+      "download_url": "https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/download/v3.0.6-docs.1/fastgpt-workflow-expert-v3.0.6_WorkBuddy_expert.zip",
       "marketplace_review": "not_submitted",
       "target_client_import": "not_verified"
     }
@@ -66,6 +66,6 @@
     "machine_names_unchanged": true,
     "workflow_migration_required": false
   },
-  "build_id": "3.0.6-20261208-release",
-  "local_revision": "release-20261208"
+  "build_id": "3.0.6-20261209-docs1",
+  "local_revision": "docs-20261209-r1"
 }

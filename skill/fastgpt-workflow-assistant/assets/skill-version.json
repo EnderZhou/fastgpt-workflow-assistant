@@ -25,7 +25,7 @@
   "desktop_package_script": "scripts/package_desktop_agents.py",
   "import_package_smoke_test": "scripts/smoke_test_skill.py",
   "full_source_selftest": "scripts/test_skill.py",
-  "local_revision": "release-20261208",
-  "local_revision_date": "2026-12-08",
-  "build_id": "3.0.6-20261208-release"
+  "local_revision": "docs-20261209-r1",
+  "local_revision_date": "2026-12-09",
+  "build_id": "3.0.6-20261209-docs1"
 }

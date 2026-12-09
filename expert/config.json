@@ -25,8 +25,8 @@
     "en": "FastGPT Expert"
   },
   "displayDescription": {
-    "zh": "FastGPT工作流与知识库专家，提供需求设计与对话日志分析、知识库优化及接口排障，交付可验证的流程",
-    "en": "FastGPT workflows and knowledge bases: design JSON, analyze conversation logs, improve retrieval and answers, troubleshoot APIs and verify changes."
+    "zh": "FastGPT工作流设计与排障，支持多表文件完整性核对、分组查询、整批确认及对话日志分析",
+    "en": "Design and debug FastGPT workflows with multi-sheet coverage checks, grouped queries, batch confirmation and conversation logs."
   },
   "avatar": "avatars/expert.png",
   "categoryId": "04-DataAI",
