@@ -1,6 +1,8 @@
 # FastGPT工作流生成助手
 
-当前公开版本：`v3.0.6`（2026-12-08）。
+完善对话重置：入口统一判定明确指令，问句和否定保留草稿，在途动作保留执行锁与只读复查。新增状态保存与旧确认回归用例。
+
+当前公开版本：`v3.0.7`（2026-12-08）。
 
 一个面向 FastGPT 及兼容自托管实例的开源 Codex Skill，用于把 AI 应用、Agent 和自动化工作流当作可版本化、可测试、可回滚的软件工程项目来开发。
 
@@ -8,15 +10,15 @@
 
 > 本项目是独立维护的社区工具，与 FastGPT、Sealos 及其关联方不存在隶属、赞助或官方背书关系。“FastGPT”等名称及相关商标归其权利人所有。本仓库不分发 FastGPT 源码或品牌素材。
 
-## 3.0.6 更新
+## 3.0.7 更新
 
 处理多 Sheet Excel 时，逐表记录读取范围、候选行和来源单元格。跨表去重后，即使设备总数相符，也要核对每张表是否读全。正文与附件范围有分歧时，先说明差异，请用户确定本批范围。
 
 大批量状态查询可以分组。遇到网关 504，保留已经查明的设备，单列失败组和缺失项。业务要求整批预查时，等结果齐全再请求一次确认；聊天里的分页仅影响展示。
 
-WorkBuddy 专家和内置技能均为 3.0.6。分享入口遇到身份校验或 HTTP 401/403 时，记录受阻步骤，继续离线校验。
+WorkBuddy 专家和内置技能均为 3.0.7。分享入口遇到身份校验或 HTTP 401/403 时，记录受阻步骤，继续离线校验。
 
-完整记录见[3.0.6 发行说明](release-notes-v3.0.6.md)。
+完整记录见[3.0.7 发行说明](release-notes-v3.0.7.md)。
 
 ## 主要能力
 
@@ -39,7 +41,7 @@ WorkBuddy 专家和内置技能均为 3.0.6。分享入口遇到身份校验或 
 
 ## 发行与安装核对
 
-专家和内置技能版本均为3.0.6，正式构建标识为`3.0.6-20261209-docs1`。本地迭代修订不是独立公开发行。导入后用实际加载目录核对版本清单；需要检查覆盖完整性时执行：
+专家和内置技能版本均为3.0.7，正式构建标识为`3.0.7-20261209-docs1`。本地迭代修订不是独立公开发行。导入后用实际加载目录核对版本清单；需要检查覆盖完整性时执行：
 
 ```text
 python scripts/verify_expert_install.py release-package.zip /actual/installed/directory --output install-report.json
@@ -56,11 +58,11 @@ python scripts/verify_expert_install.py release-package.zip /actual/installed/di
 - 版本清单：`https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/latest.json`
 - 最新安装包：`https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/fastgpt-workflow-assistant-latest.zip`
 
-每个 Release 同时保留版本化安装包，例如 `fastgpt-workflow-assistant-v3.0.6.zip`，用于审计与回滚。压缩包根目录直接包含 `SKILL.md`，没有多余的外层目录；精简生产包不携带打包脚本、研发期测试夹具和工程调研资料。
+每个 Release 同时保留版本化安装包，例如 `fastgpt-workflow-assistant-v3.0.7.zip`，用于审计与回滚。压缩包根目录直接包含 `SKILL.md`，没有多余的外层目录；精简生产包不携带打包脚本、研发期测试夹具和工程调研资料。
 
 ### WorkBuddy 开放平台发布
 
-请下载[WorkBuddy专用最新版](https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/fastgpt-workflow-assistant-WorkBuddy-latest.zip)，不要上传上面的通用包。专用包根目录直接放SKILL.md，资源目录下只放文件，并补齐中英文展示名、描述、版本及作者；详见[客户端分发说明](skill/fastgpt-workflow-assistant/references/桌面Agent分发.md)。3.0.6已离线验证包结构和元数据，尚待目标开放平台实际上传确认。
+请下载[WorkBuddy专用最新版](https://github.com/EnderZhou/fastgpt-workflow-assistant/releases/latest/download/fastgpt-workflow-assistant-WorkBuddy-latest.zip)，不要上传上面的通用包。专用包根目录直接放SKILL.md，资源目录下只放文件，并补齐中英文展示名、描述、版本及作者；详见[客户端分发说明](skill/fastgpt-workflow-assistant/references/桌面Agent分发.md)。3.0.7已离线验证包结构和元数据，尚待目标开放平台实际上传确认。
 
 公开技能只包含通用工作流设计、调试、测试与发布方法；不内置公司网络准入、设备类型、期限或资产平台策略。
 
@@ -129,14 +131,14 @@ python skill/fastgpt-workflow-assistant/scripts/check_skill_version.py `
 python skill/fastgpt-workflow-assistant/scripts/test_skill.py
 python skill/fastgpt-workflow-assistant/scripts/package_skill.py `
   skill/fastgpt-workflow-assistant `
-  dist/fastgpt-workflow-assistant-v3.0.6.zip `
+  dist/fastgpt-workflow-assistant-v3.0.7.zip `
   --profile slim-production --enforce-versioned-name
 ```
 
 完整仓库压缩包：
 
 ```powershell
-python tools/package_repository.py . ../FastGPT-Workflow-Generator-Assistant_GitHub_v3.0.6.zip --force
+python tools/package_repository.py . ../FastGPT-Workflow-Generator-Assistant_GitHub_v3.0.7.zip --force
 ```
 
 ## 参与完善
@@ -166,8 +168,8 @@ python tools/package_repository.py . ../FastGPT-Workflow-Generator-Assistant_Git
 
 安全审查支持：建设安全原则与已开发JSON只读审查。运行`audit_workflow_security.py`生成脱敏静态清单，需人工及服务端补证，不代表安全认证。
 
-## WorkBuddy 专家 v3.0.6
+## WorkBuddy 专家 v3.0.7
 
-下载 Release 中的 `fastgpt-workflow-expert-v3.0.6_WorkBuddy_expert.zip`，在专家更新入口提交。展示名为「FastGPT工作流专家」，内置完整技能3.0.6。专家与技能使用相同发行号但分别记录版本；这是发行管理对齐，不改变现有业务工作流格式。技能上传仍选 `_WorkBuddy_import-ready.zip`。
+下载 Release 中的 `fastgpt-workflow-expert-v3.0.7_WorkBuddy_expert.zip`，在专家更新入口提交。展示名为「FastGPT工作流专家」，内置完整技能3.0.7。专家与技能使用相同发行号但分别记录版本；这是发行管理对齐，不改变现有业务工作流格式。技能上传仍选 `_WorkBuddy_import-ready.zip`。
 
 源码：`expert/`；构建：`python tools/build_workbuddy_expert.py`（先生成对应技能ZIP）。新包的目标客户端导入与市场审核待验证。本地/GitHub版本不等于WorkBuddy市场生效版本。

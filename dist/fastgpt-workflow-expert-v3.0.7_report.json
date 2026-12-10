@@ -1,0 +1,49 @@
+{
+  "expert": "fastgpt-workflow-expert",
+  "expert_version": "3.0.7",
+  "embedded_skill_version": "3.0.7",
+  "local_revision": "release-20261210",
+  "file": "fastgpt-workflow-expert-v3.0.7_WorkBuddy_expert.zip",
+  "sha256": "8869A28C41E9F120D65B26C5ACC692DABBA2FB250696BAD035C3FD629C10A49A",
+  "files": 80,
+  "embedded_skill_byte_identical": true,
+  "zip_crc": "passed",
+  "extracted_skill_smoke": "passed",
+  "name_length_limit": 15,
+  "name_characters": {
+    "zh": 12,
+    "en": 14
+  },
+  "client_import": "not_verified",
+  "marketplace_review": "not_submitted",
+  "marketplace_effective_version": "not_checked",
+  "version_evidence": {
+    "experts": [
+      {
+        "file": ".codebuddy-plugin/plugin.json",
+        "name": "fastgpt-workflow-expert",
+        "expert_version": "3.0.7",
+        "declared_skills": [
+          "./skills/fastgpt-workflow-assistant"
+        ],
+        "sha256": "eef5c7ffa07b74fa5e74afa0e76f06c102a0daa2ac87d1c7a9197eb2ac19cbd1"
+      }
+    ],
+    "skills": [
+      {
+        "file": "skills/fastgpt-workflow-assistant/assets/skill-version.json",
+        "name": "fastgpt-workflow-assistant",
+        "skill_version": "3.0.7",
+        "local_revision": "release-20261210",
+        "build_id": "3.0.7-20261210-reset",
+        "skill_entry_present": true,
+        "sha256": "ef90180722e34b4b4fcf054c6df0fab46be0ae50c4296334c5eb2fc6ee0cac27"
+      }
+    ],
+    "warnings": [],
+    "archive_sha256": "8869a28c41e9f120d65b26c5acc692dabba2fb250696bad035c3fd629c10a49a",
+    "platform_version": "unknown",
+    "marketplace_effective_version": "not_checked",
+    "scope": "local metadata only; node version and download time do not establish platform or publication version"
+  }
+}

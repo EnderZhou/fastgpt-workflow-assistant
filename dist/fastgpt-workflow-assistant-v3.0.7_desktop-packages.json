@@ -1,0 +1,42 @@
+{
+  "skill_name": "fastgpt-workflow-assistant",
+  "version": "3.0.7",
+  "generated_for": [
+    "Trae",
+    "WorkBuddy",
+    "Hermes Agent",
+    "Agent Skills compatible clients"
+  ],
+  "validation_status": "candidate packages; target-client import pending",
+  "packages": {
+    "trae": {
+      "file": "fastgpt-workflow-assistant-v3.0.7_Trae_import-ready.zip",
+      "sha256": "61FE8CAE6EE69D030975F8997328878EC82B31DCD42780184A3D9303D2E5418E",
+      "size": 470387,
+      "files": 75,
+      "skill_entry": "SKILL.md"
+    },
+    "workbuddy": {
+      "file": "fastgpt-workflow-assistant-v3.0.7_WorkBuddy_import-ready.zip",
+      "sha256": "D4AF5182ECF6CE5AD5D1A49355D771A3770F21F6964AD918AC299C7A939E3D7F",
+      "size": 469884,
+      "files": 75,
+      "skill_entry": "SKILL.md",
+      "max_path_parts": 2
+    },
+    "agent_skills": {
+      "file": "fastgpt-workflow-assistant-v3.0.7_AgentSkills_folder.zip",
+      "sha256": "1AD775BBBC30FC95FF84530CEDEBF7260F73E891EECF14E1AF8BE43E942DD942",
+      "size": 474437,
+      "files": 75,
+      "skill_entry": "fastgpt-workflow-assistant/SKILL.md"
+    },
+    "hermes": {
+      "file": "fastgpt-workflow-assistant-v3.0.7_Hermes_folder.zip",
+      "sha256": "1AD775BBBC30FC95FF84530CEDEBF7260F73E891EECF14E1AF8BE43E942DD942",
+      "size": 474437,
+      "files": 75,
+      "skill_entry": "fastgpt-workflow-assistant/SKILL.md"
+    }
+  }
+}
