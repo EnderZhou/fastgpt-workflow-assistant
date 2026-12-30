@@ -179,3 +179,5 @@ python tools/package_repository.py . ../FastGPT-Workflow-Generator-Assistant_Git
 ## 依赖与权利说明
 
 非官方 FastGPT 工作流助手，参考 https://doc.fastgpt.io 和 https://github.com/labring/FastGPT 的工作流格式。平台代码另受 FastGPT Open Source License 约束，包内不含平台程序。离线校验使用 Python 和 Node.js。 原创部分采用 Apache-2.0。详见 [随包声明](skill/fastgpt-workflow-assistant/NOTICE.txt)。发布前运行 `python verify_rights.py 发行包.zip`，逐一检查技能及专家包。
+
+本版使用新编的折纸问答测试正常回复、异常前缀和未填写的变量。异常时提示补充信息或转人工，避免回显错误内容。

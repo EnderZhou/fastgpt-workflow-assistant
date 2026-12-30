@@ -1,0 +1,18 @@
+{
+  "importable": false,
+  "description": "离线示例。将 answer 与可选 supportContact 传给 main 的 params。下游展示 finalText，retry 仅记录是否使用兜底。",
+  "examples": [
+    {
+      "answer": "请将纸张横向对折，再沿折痕压平。",
+      "retry": false
+    },
+    {
+      "answer": "暂无足够信息判断选用了哪种纸张。",
+      "retry": true
+    },
+    {
+      "answer": "请把 {{纸张规格}} 放在桌面。",
+      "retry": true
+    }
+  ]
+}

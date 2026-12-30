@@ -106,7 +106,7 @@ WorkBuddy 专家和内置技能均为 3.0.8。分享入口遇到身份校验或 
 
 涉及文件上传、文档解析、图纸图片、多文件对比或“内容是否准确”时，必须读取 [文件输入与多文件审核](references/文件输入与多文件审核.md)。可使用 `scripts/configure_file_input.py` 在现有工作流上补齐上传配置、`userFiles` 输出以及指定判断/AI节点的引用，然后按目标实例回导结果复核。
 
-v2.6.3 新增资产：`assets/workflow-templates/retry-pattern.json`（非导入式守卫/兜底设计参考，强调 `{{$nodeId.var$}}` 语法）、`assets/code-snippets/ip-mac-validation.js`、`assets/code-snippets/answer-guard-template.js` 和 `assets/功能画像示例.json`。使用前按目标工作流替换支持渠道、阈值和业务断言，不直接复制示例业务值。
+通用示例见 `assets/workflow-templates/reply-quality.json` 和 `assets/code-snippets/choose-reply.js`。这是离线输入输出约定，不能直接导入。retry 为兜底标志，不触发模型调用。按需求配置人工支持渠道。网络地址校验另见 `assets/code-snippets/ip-mac-validation.js`。
 
 ### 3. VALIDATE
 
@@ -115,7 +115,7 @@ v2.6.3 新增资产：`assets/workflow-templates/retry-pattern.json`（非导入
 ```powershell
 python scripts/validate_fastgpt_workflow.py agent.json --strict
 python scripts/validate_fastgpt_workflow.py new.json --baseline old.json --expect-preserve-layout --expect-preserve-models --strict
-python scripts/validate_fastgpt_workflow.py new.json --expected-app-version V3.5.14 --strict
+python scripts/validate_fastgpt_workflow.py new.json --expected-app-version V1.0.1 --strict
 # 仅在使用知识库时执行
 python scripts/audit_fastgpt_kb.py knowledge-base --max-chars 2000 --strict
 ```

@@ -39,7 +39,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--expect-preserve-layout", action="store_true", help="要求原节点坐标不变")
     parser.add_argument("--expect-preserve-models", action="store_true", help="要求模型配置不变")
     parser.add_argument("--node", help="用于 JavaScript 语法检查的 Node.js 可执行文件")
-    parser.add_argument("--expected-app-version", help="检查全局变量显示标签中的应用版本，例如V3.5.14")
+    parser.add_argument("--expected-app-version", help="检查全局变量显示标签中的应用版本，例如V1.0.1")
     parser.add_argument("--json", action="store_true", dest="json_output", help="输出机器可读 JSON")
     parser.add_argument("--strict", action="store_true", help="把 warning 也视为失败")
     return parser.parse_args()
@@ -120,7 +120,7 @@ def scan_strings(value: Any, path: str = "$"):
 def normalize_app_version(value: str) -> str:
     match = VERSION_LABEL_PATTERN.search(str(value or "").strip())
     if not match:
-        raise ValueError(f"无法解析应用版本：{value!r}，示例为V3.5.14")
+        raise ValueError(f"无法解析应用版本：{value!r}，示例为V1.0.1")
     return match.group(1)
 
 

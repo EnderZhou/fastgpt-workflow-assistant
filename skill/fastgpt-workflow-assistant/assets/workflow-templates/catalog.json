@@ -25,22 +25,14 @@
       "verified_server_versions": []
     },
     {
-      "id": "retry-guard-reply",
-      "file": "retry-pattern.json",
+      "id": "reply-quality",
+      "file": "reply-quality.json",
       "platform": "FastGPT-compatible",
       "application_mode": "pattern-reference",
-      "schema_hint": "non-importable conceptual pattern for answer guard and fallback reply",
-      "node_types": [
-        "placeholder",
-        "code",
-        "answerNode"
-      ],
-      "source_evidence": "pattern extracted from V3.5.14 retry mechanism fix; cross-node variable references use {{$nodeId.var$}} syntax",
-      "verification": {
-        "offline_structure": "pass",
-        "target_platform_import": "not-applicable"
-      },
-      "use_when": "Add answer-quality guard and fallback to an existing workflow; true retries require bounded retry logic; validate with FG080/FG081/FG082 diagnostics"
+      "schema_hint": "Offline input and output examples only",
+      "source_evidence": "Independent synthetic examples for this release",
+      "importable": false,
+      "use_when": "Select a reply without calling a model"
     }
   ],
   "code_snippets": [
@@ -51,10 +43,10 @@
       "use_when": "Code node needs to validate IP/MAC input before downstream processing"
     },
     {
-      "id": "answer-guard-template",
-      "file": "../code-snippets/answer-guard-template.js",
-      "purpose": "Evaluate answer quality and generate fallback text with configurable support contact",
-      "use_when": "Pair with retry-guard-reply pattern to guard LLM or retrieval answers"
+      "id": "choose-reply",
+      "file": "../code-snippets/choose-reply.js",
+      "purpose": "Return a useful answer or a clarification prompt",
+      "use_when": "Evaluate the reply-quality examples"
     }
   ]
 }

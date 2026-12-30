@@ -337,19 +337,19 @@ def main() -> int:
         stale_version_workflow = temporary_root / "stale-version-workflow.json"
         stale_version_data = json.loads((FIXTURES / "valid-workflow.json").read_text(encoding="utf-8"))
         stale_version_data["chatConfig"] = {
-            "variables": [{"key": "contextState", "label": "V3.5.13会话上下文状态"}]
+            "variables": [{"key": "contextState", "label": "V1.0.0会话上下文状态"}]
         }
         stale_version_workflow.write_text(json.dumps(stale_version_data, ensure_ascii=False), encoding="utf-8")
         stale_version_result = run(
             str(ROOT / "validate_fastgpt_workflow.py"), str(stale_version_workflow),
-            "--expected-app-version", "V3.5.14", "--json", "--strict", expected=1,
+            "--expected-app-version", "V1.0.1", "--json", "--strict", expected=1,
         )
         assert "FG084" in {item["code"] for item in json.loads(stale_version_result.stdout)["diagnostics"]}
-        stale_version_data["chatConfig"]["variables"][0]["label"] = "V3.5.14会话上下文状态"
+        stale_version_data["chatConfig"]["variables"][0]["label"] = "V1.0.1会话上下文状态"
         stale_version_workflow.write_text(json.dumps(stale_version_data, ensure_ascii=False), encoding="utf-8")
         current_version_result = run(
             str(ROOT / "validate_fastgpt_workflow.py"), str(stale_version_workflow),
-            "--expected-app-version", "V3.5.14", "--json", "--strict",
+            "--expected-app-version", "V1.0.1", "--json", "--strict",
         )
         assert not [
             item for item in json.loads(current_version_result.stdout)["diagnostics"]
@@ -389,9 +389,28 @@ def main() -> int:
         assert version_diff_report["changed_node_count"] == 1
         assert version_diff_report["changed_nodes"]
 
-        answer_guard = (ROOT.parent / "assets" / "code-snippets" / "answer-guard-template.js").read_text(encoding="utf-8")
+        answer_guard = (ROOT.parent / "assets" / "code-snippets" / "choose-reply.js").read_text(encoding="utf-8")
         assert "内部编号" not in answer_guard and "supportContact" in answer_guard
 
+        examples = json.loads((ROOT.parent / 'assets/workflow-templates/reply-quality.json').read_text(encoding='utf8'))
+        assert examples['importable'] is False
+        cases = examples['examples'] + [{'answer': v, 'retry': True} for v in
+            [None, 3, '', '短句', ' Error: private message', '未找到符合要求的记录数据', 'null data received']]
+        cases.extend([{'answer': '1234567890', 'retry': False}, {'answer': ' 1234567890 ', 'retry': False}])
+        subprocess.run(['node', '-e', answer_guard + '''
+const assert = require('node:assert/strict');
+(async () => {
+  for (const {answer, retry} of JSON.parse(process.argv[1])) {
+    const result = await main({params: {answer, supportContact: '服务台'}});
+    assert.equal(result.retry, retry);
+    if (retry) {
+      assert.ok(result.finalText.includes('服务台'));
+      assert.ok(!result.finalText.includes('private message'));
+    } else assert.equal(result.finalText, answer);
+  }
+  assert.ok((await main()).finalText.includes('人工支持'));
+})().catch(error => {console.error(error);process.exitCode = 1;});
+''', json.dumps(cases)], check=True)
         file_input_source = temporary_root / "file-input-source.json"
         file_input_output = temporary_root / "file-input-output.json"
         file_input_data = json.loads((FIXTURES / "valid-workflow.json").read_text(encoding="utf-8"))
@@ -436,7 +455,7 @@ def main() -> int:
             assert "scripts/generate_random_test_cases.py" in names
             assert "scripts/compare_workflow_versions.py" in names
             assert "scripts/configure_file_input.py" in names
-            assert "assets/workflow-templates/retry-pattern.json" in names
+            assert "assets/workflow-templates/reply-quality.json" in names
             assert "assets/功能画像示例.json" in names
             assert "scripts/package_skill.py" not in names
             assert "scripts/package_desktop_agents.py" not in names
