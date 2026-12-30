@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EXPECTED_NAME = "fastgpt-workflow-assistant"
-EXPECTED_VERSION = "3.0.7"
+EXPECTED_VERSION = "3.0.8"
 
 
 def run(*arguments: str) -> subprocess.CompletedProcess[str]:

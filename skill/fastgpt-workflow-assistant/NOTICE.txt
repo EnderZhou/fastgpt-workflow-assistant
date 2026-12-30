@@ -1,0 +1,7 @@
+非官方 FastGPT 工作流助手，参考 https://doc.fastgpt.io 和 https://github.com/labring/FastGPT 的工作流格式。平台代码另受 FastGPT Open Source License 约束，包内不含平台程序。离线校验使用 Python 和 Node.js。
+
+原创部分采用 Apache-2.0。项目地址 https://github.com/EnderZhou/fastgpt-workflow-assistant 。
+
+v4.16.2 和 v4.17.0 的平台许可包含多租户服务和控制台标志附加条件。格式标记 481 仅用于兼容。retry-pattern.json 是兜底设计参考，V3.5.14 是应用标签。方法参考见仓库 references/同类技能工程参考.md，平台文档见 references/官方文档索引.md。
+
+技能头像由作者使用 ChatGPT 生成，沿用原图。产品名称仅用于说明兼容范围，不代表官方背书。

@@ -1,0 +1,1 @@
+非官方 FastGPT 工作流助手，参考 https://doc.fastgpt.io 和 https://github.com/labring/FastGPT 的工作流格式。平台代码另受 FastGPT Open Source License 约束，包内不含平台程序。离线校验使用 Python 和 Node.js。 原创部分 Apache-2.0 https://github.com/EnderZhou/fastgpt-workflow-assistant
