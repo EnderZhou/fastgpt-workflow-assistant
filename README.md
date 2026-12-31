@@ -10,6 +10,12 @@
 
 > 本项目是独立维护的社区工具，与 FastGPT、Sealos 及其关联方不存在隶属、赞助或官方背书关系。“FastGPT”等名称及相关商标归其权利人所有。本仓库不分发 FastGPT 源码或品牌素材。
 
+## 各平台入口
+
+- WorkBuddy 技能 · [FastGPT工作流生成助手](https://www.workbuddy.cn/share/asset?shareCode=LQ5ANgAzVWQyyGmPoj1wiA&sig=ohVd-Mqet-3f4hjQ)
+- WorkBuddy 专家 · [FastGPT工作流专家](https://www.workbuddy.cn/share/asset?shareCode=sW4WuSlmFIvYnxZ2fzbKWt&sig=OeppA27NrqSMV4Tk)
+- 技能平台 · [SkillHub](https://skillhub.cn/skills/indiv-enderzhou/fastgpt-workflow-assistant) · [ClawHub](https://clawhub.ai/enderzhou/fastgpt-workflow-assistant) · [魔搭 ModelScope](https://www.modelscope.cn/skills/zptxwd/fastgpt-workflow-assistant) · [技能派](https://skillpie.cn/skills?skill=fastgpt-workflow-assistant) · [千问 AI](https://www.qianwenai.com/hub/skills/@user_cg48t/fastgpt-workflow-assistant) · [虾评（试用版）](https://xiaping.coze.com/skill/02b3a3e9-be99-4b91-ae7a-cd4f6b262b00)
+
 ## 3.0.8 更新
 
 补齐随包许可和素材说明。以下为沿用的工作流能力。
